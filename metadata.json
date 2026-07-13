@@ -1,0 +1,6 @@
+{
+  "name": "Ababil Pay",
+  "description": "A pristine, premium payment and wallet application styled with an ultra-clean, high-contrast Swiss-modernist dark-mode layout with cyber neon accents. Supports multi-chain balances, send/receive flows with QR codes, invoices, transaction history, and custom security settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
